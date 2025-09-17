@@ -1,0 +1,9 @@
+
+#tr, td, th{
+    border: 1px solid black;
+    text-align: center;
+    border-collapse: collapse;
+}
+table{
+    border-collapse: collapse;
+}
